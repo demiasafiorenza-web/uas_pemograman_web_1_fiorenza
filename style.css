@@ -1,0 +1,167 @@
+/* =========================
+   RESET & BASE
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Garamond", "Georgia", serif;
+    background: linear-gradient(to bottom, #fdf6e3, #e6d8b0);
+    color: #2c2c2c;
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER / BANNER
+========================= */
+.banner {
+    background-image: url('https://i.pinimg.com/736x/48/1b/e8/481be890fb7ca7304a15c9f4433ffcf1.jpg');
+    text-align: center;
+    padding: 80px 20px;
+    color: #d6a742;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.banner h1 {
+    font-size: 3.5rem;
+    letter-spacing: 2px;
+}
+
+.banner p {
+    font-size: 1.3rem;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+nav {
+    background-color: rgba(44, 44, 44, 0.85);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fdf6e3;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #ffd700;
+    text-shadow: 1px 1px 4px #000;
+}
+
+/* =========================
+   CONTENT
+========================= */
+.content {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.content h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #5a3e1b;
+    border-bottom: 2px solid #ffd700;
+    display: inline-block;
+    padding-bottom: 5px;
+    
+}
+
+.content p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* =========================
+   CLOCK
+========================= */
+.clock {
+    background-color: rgba(255, 223, 0, 0.1);
+    border: 2px solid #ffd700;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    max-width: 300px;
+    margin: 30px auto;
+}
+
+.clock h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #b8860b;
+}
+
+.clock p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #5a3e1b;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(44, 44, 44, 0.85);
+    color: #fdf6e3;
+    font-size: 0.9rem;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media screen and (max-width: 768px) {
+    .banner h1 {
+        font-size: 2.5rem;
+    }
+    nav ul {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+    nav ul li {
+        margin: 10px 0;
+    }
+}
+/* =========================
+   GALLERY
+========================= */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; /* jarak antar foto */
+    margin: 40px 0;
+}
+
+.gallery img {
+    width: 250px;       /* lebar foto, bisa diubah sesuai selera */
+    height: auto;       /* biar proporsional */
+    border: 2px solid #ffd700; /* border emas ala Odyssey */
+    border-radius: 8px;          /* sudut melengkung */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4); /* efek dramatis */
+    transition: transform 0.3s ease; /* efek hover halus */
+}
+
+.gallery img:hover {
+    transform: scale(1.05); /* sedikit membesar saat hover */
+}
